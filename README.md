@@ -135,7 +135,7 @@ Même protocole pour toutes les variantes (mêmes jeux, mêmes graines, 8 époqu
 | Équilibre le plus proche seul | 5,0 | guide le réseau sans critère d'équilibre |
 | Erreur quadratique vers le premier équilibre | 3,8 | la cible dépend d'un ordre arbitraire |
 | Exploitabilité seule | 2,8 | critère exact, mais sans guidage supervisé |
-| **Perte retenue : équilibre le plus proche + exploitabilité, K = 4** | **3,8** | **meilleur compromis : ε moyen le plus bas (0,0044), couverture élevée** |
+| **Perte retenue : équilibre le plus proche + exploitabilité, K = 4** | **0.2** | **meilleur compromis : ε moyen le plus bas (0,0044), couverture élevée** |
 | Une seule hypothèse (K = 1) | 19,8 | les hypothèses ne se spécialisent pas |
 
 Forme de la perte retenue, pour chaque jeu : `L = min_k ℓ_k`, avec `ℓ_k = distance à l'équilibre connu le plus proche + λ·E_k` (jeu sans étiquette : `ℓ_k = λ·E_k`), où `E_k` est l'exploitabilité de l'hypothèse k.
@@ -145,7 +145,7 @@ Forme de la perte retenue, pour chaque jeu : `L = min_k ℓ_k`, avec `ℓ_k = di
 | Réglage | Échec (%) | Diversité des hypothèses |
 |---|---|---|
 | λ = 1 | 3,2 | 0,634 |
-| **λ = 5, α = 1 (retenu)** | **2,5** | **0,966** |
+| **λ = 5, α = 1 (retenu)** | **1,3** | **0,966** |
 | λ = 20 | 2,5 | 0,404 |
 | λ = 100 | 3,2 | 0,589 |
 | α = 0 (moyenne des hypothèses seule) | 19,2 | 0,007 |
