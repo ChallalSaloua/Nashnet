@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "Si vous utilisez ce travail, merci de le citer."
+title: "NashNet : prédiction de l'équilibre de Nash en stratégies mixtes par optimisation et réseau de neurones équivariant"
+type: software
+authors:
+  - family-names: "REHAL"
+    given-names: "Amel"
+  - family-names: "GHEMMOUR"
+    given-names: "Lehna"
+  - family-names: "CHALLAL"
+    given-names: "Saloua"
+repository-code: "https://github.com/VOTRE-COMPTE/nashnet"
+license: MIT
+date-released: "2026-12-20"
+keywords:
+  - Nash equilibrium
+  - game theory
+  - conjugate gradient
+  - equivariant neural network

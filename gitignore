@@ -1,0 +1,11 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+# Système
+.DS_Store
+Thumbs.db
+# Fichiers lourds (modèles, données brutes)
+*.pt
+*.pth
